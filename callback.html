@@ -1,4 +1,13 @@
-<!DOCTYPE html><html lang="de"><meta charset="utf-8"><title>Fertig</title>
-<h1>Fast geschafft</h1>
-<p>Kopiere jetzt die komplette Adresse oben aus der Adresszeile und füge sie im Programm ein.</p>
-</html>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TikTok connected</title>
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 20px;line-height:1.5}</style></head>
+<body>
+<h1 id="t">TikTok account connected</h1>
+<p id="m">Thanks! TikTok has granted access. Shorts Poster finishes the connection on its server and will post your approved videos at the scheduled times.</p>
+<p><a href="index.html">Back to Shorts Poster</a></p>
+<script>
+var q=new URLSearchParams(location.search);
+if(q.get("error")){document.getElementById("t").textContent="Connection cancelled";document.getElementById("m").textContent="TikTok did not grant access ("+q.get("error")+"). You can try again from the start page.";}
+</script>
+</body></html>
